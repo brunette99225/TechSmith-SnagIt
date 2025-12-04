@@ -1,0 +1,2 @@
+# TechSmith-SnagIt
+TechSmith SnagIt
